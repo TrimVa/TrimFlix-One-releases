@@ -48,14 +48,41 @@ Commencez un film sur la TV, finissez-le sur votre téléphone (app **TrimFlix O
 
 Un « vu », un titre de Ma liste ou un profil supprimé sur un appareil l'est aussi sur les autres. Couper un interrupteur n'efface rien ailleurs.
 
-## 5. Mises à jour
+## 5. Demander un film ou une série
+
+Un titre n'est dans aucune de vos playlists ? Vous pouvez le demander à votre revendeur :
+
+- sur la page des sources du titre, **« Demander ce titre »** (affiché à la place de « aucune source », ou en haut de la liste si seuls des addons l'ont) ;
+- ou par un **appui long sur son affiche**, puis « Demander ce titre ».
+
+Choisissez la **langue** (VF, VFQ, VOSTFR, VO, MULTI), la **qualité** (1080p ou 4K, avec le HDR voulu en 4K), la **saison** pour une série, et si vous le souhaitez les sous-titres français, la version longue ou un commentaire. Vous recevez **un message dans l'app** dès que votre revendeur a traité la demande. Une seule demande par titre est gardée.
+
+## 6. Signaler un problème
+
+Une chaîne, un film ou un épisode qui ne marche pas ? **« Signaler un problème »** :
+
+- dans le **lecteur** (la rangée de boutons, icône drapeau) ;
+- dans le **menu d'une chaîne** du guide (appui long sur OK) ou dans les options du lecteur Live TV.
+
+Choisissez ce qui ne va pas (pas d'image, coupures, pas de son, mauvaise langue, mauvaise chaîne ou mauvais film, guide faux, mauvaise qualité, ne se lance pas, autre) et ajoutez un commentaire si vous voulez. Votre revendeur est prévenu tout de suite, avec votre ligne, la chaîne ou le titre, la version de l'app et le modèle de votre appareil. **Votre mot de passe et l'adresse du flux ne sont jamais envoyés.** Vous recevez un message quand le problème est réglé.
+
+## 7. Messages de votre revendeur
+
+Les réponses à vos demandes et signalements, et les annonces de votre revendeur, s'affichent dans l'app (à l'ouverture, ou dans les 5 minutes si elle est déjà ouverte). Chaque message ne s'affiche qu'une fois.
+
+## 8. Trakt, Simkl et MDBList
+
+La connexion se fait dans **Réglages > Suivi**. Elle utilise les identifiants de votre revendeur : si un service n'est pas disponible, relancez l'app une fois l'appareil activé, puis contactez votre revendeur.
+
+## 9. Mises à jour
 
 L'app vous propose elle-même les nouvelles versions. Installez-les **par-dessus** l'app actuelle.
 
-## 6. En cas de souci
+## 10. En cas de souci
 
 - **Pas de chaînes** : l'appareil n'est pas encore activé. Vérifiez dans **Réglages > Mon appareil**, puis contactez votre revendeur avec l'identifiant affiché.
 - **« Cet appareil est bloqué »** : contactez votre revendeur.
+- **« Ce titre n'est pas encore disponible »** : aucune de vos playlists ne le propose. Utilisez « Demander ce titre ».
 - **Addons ou rangées absents** : patientez 5 minutes, l'app relit régulièrement les réglages de votre revendeur.
 - **Vous avez désinstallé puis réinstallé l'app** : prévenez votre revendeur. Il doit réinitialiser la clé de l'appareil, sinon addons, réglages et synchronisation restent bloqués.
 
